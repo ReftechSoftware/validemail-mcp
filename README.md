@@ -1,5 +1,7 @@
 # ValidEmail MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-reftechsoftware-validemail-mcp-6cdeb342/badge.svg)](https://www.tensorblock.co/mcp/servers/github-reftechsoftware-validemail-mcp-6cdeb342)
+
 The official [MCP](https://modelcontextprotocol.io) server for [ValidEmail](https://validemail.net). It lets your AI assistant check whether an email address can receive mail, without sending an email to it.
 
 Ask things like:
