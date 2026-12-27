@@ -17,7 +17,7 @@
   "type": "module",
   "bin": { "validemail-mcp": "index.js" },
   "files": ["index.js", "server.js"],
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=22.12" },
   "scripts": { "test": "node --test test/*.test.js" },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",

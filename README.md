@@ -19,7 +19,7 @@ Some mail servers do not answer at once. The assistant is then told how long to 
 
 ## Set up
 
-You need [Node.js](https://nodejs.org) 18 or newer and an API key. Create an account at [validemail.net](https://validemail.net) and copy the key from the dashboard. New accounts get 10 free credits.
+You need [Node.js](https://nodejs.org) 22.12 or newer and an API key. Create an account at [validemail.net](https://validemail.net) and copy the key from the dashboard. New accounts get 10 free credits.
 
 Claude Desktop, Cursor and most other apps use this in their MCP settings file:
 
