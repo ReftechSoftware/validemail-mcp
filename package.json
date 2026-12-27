@@ -1,0 +1,27 @@
+{
+  "name": "@validemail/mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.ReftechSoftware/validemail-mcp",
+  "description": "Official MCP server for ValidEmail: let your AI assistant check whether an email address can receive mail",
+  "license": "MIT",
+  "homepage": "https://validemail.net",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ReftechSoftware/validemail-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ReftechSoftware/validemail-mcp/issues"
+  },
+  "author": "ValidEmail <info@validemail.net>",
+  "keywords": ["mcp", "mcp-server", "model context protocol", "email verification", "email validation", "email verifier", "validemail"],
+  "type": "module",
+  "bin": { "validemail-mcp": "index.js" },
+  "files": ["index.js", "server.js"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@validemail/client": "^0.1.0",
+    "zod": "^4.6.6"
+  }
+}
