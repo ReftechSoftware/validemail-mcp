@@ -19,6 +19,8 @@ Some mail servers do not answer at once. The assistant is then told how long to 
 
 ## Set up
 
+> The npm package is not released yet, so the setup below does not work until it is.
+
 You need [Node.js](https://nodejs.org) 22.12 or newer and an API key. Create an account at [validemail.net](https://validemail.net) and copy the key from the dashboard. New accounts get 10 free credits.
 
 Claude Desktop, Cursor and most other apps use this in their MCP settings file:
