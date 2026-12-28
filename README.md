@@ -52,7 +52,7 @@ claude mcp add validemail --env VALIDEMAIL_API_KEY=YOUR_API_KEY -- npx -y @valid
 
 ## Support
 
-info@validemail.net
+Setup and common questions: [validemail.net/integrations/mcp](https://validemail.net/integrations/mcp). Or write to info@validemail.net
 
 ## License
 
