@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "validemail": {
+      "command": "npx",
+      "args": ["-y", "@validemail/mcp"],
+      "env": { "VALIDEMAIL_API_KEY": "YOUR_API_KEY" }
+    }
+  }
+}

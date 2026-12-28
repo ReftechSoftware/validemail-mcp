@@ -98,3 +98,8 @@ test('the registry file and the package agree', () => {
   assert.deepEqual([server.name, server.version, server.packages[0].identifier, server.packages[0].version], [pkg.mcpName, pkg.version, pkg.name, pkg.version]);
   assert.ok(server.description.length <= 100);
 });
+
+test('the plugin file has the settings shown in the README', () => {
+  const shown = /```json\n(\{[\s\S]*?\n\})\n```/.exec(readFileSync('README.md', 'utf8'))[1];
+  assert.deepEqual(JSON.parse(readFileSync('.mcp.json', 'utf8')), JSON.parse(shown));
+});
