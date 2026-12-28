@@ -1,0 +1,20 @@
+{
+  "name": "validemail",
+  "version": "0.1.0",
+  "description": "Check whether an email address can receive mail, without sending an email to it. Uses your own ValidEmail API key.",
+  "mcpServers": {
+    "validemail": {
+      "command": "npx",
+      "args": ["-y", "@validemail/mcp"],
+      "env": { "VALIDEMAIL_API_KEY": "${VALIDEMAIL_API_KEY}" }
+    }
+  },
+  "settings": [
+    {
+      "name": "ValidEmail API key",
+      "description": "Copy it from your dashboard at https://validemail.net/Main. New accounts get 10 free credits.",
+      "envVar": "VALIDEMAIL_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
